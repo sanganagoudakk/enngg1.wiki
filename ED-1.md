@@ -14,7 +14,7 @@ Our project is to manufacture a machine which sketches different styles and patt
 ### DC MOTOR:
 ![](https://user-images.githubusercontent.com/42512399/49358594-39188d00-f6f9-11e8-9c8c-d2b0f2b505d4.jpg)
 ### ACRYLIC SHEET:
-
+![](https://user-images.githubusercontent.com/42512399/49359083-04a5d080-f6fb-11e8-9be0-5d32263922c5.jpg)
 
 
 
