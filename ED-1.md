@@ -10,4 +10,9 @@ Our project is to manufacture a machine which sketches different styles and patt
 •	- The components used for this project are:
 1. Mechanical
 ### NUTS AND BOLTS:
+![](https://user-images.githubusercontent.com/42512399/49358377-77fa1300-f6f8-11e8-9557-c262ed2eb081.jpg)
+### DC MOTOR
+A DC motor of 3.5 rpm is used
+
+
 
